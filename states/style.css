@@ -1,0 +1,155 @@
+.model-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 35px;
+}
+
+.model-card {
+  position: relative;
+  background: #FFFFFF;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid #EFE6DA;
+  max-width: 280px;   /* 👈 prevents browser-wide stretch */
+  margin: 0;
+}
+
+/* IMAGE FIX */
+.model-card img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  transition: none; /* ❌ no zoom */
+}
+
+.model-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 28px rgba(0,0,0,0.12);
+}
+
+.model-card p {
+  padding: 14px;
+  color: #7A7A7A;
+  font-size: 15px;
+}
+
+.model-card {
+  position: relative;
+  background: #FFFFFF;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid #EFE6DA;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.model-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 28px rgba(0,0,0,0.12);
+}
+
+/* DISCOUNT BADGE */
+.discount-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #B58B00;
+  color: #fff;
+  font-size: 12px;
+  padding: 6px 10px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+/* IMAGE */
+.model-card img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+}
+
+/* PRODUCT INFO */
+.product-info {
+  padding: 14px;
+  text-align: center;
+}
+
+.product-name {
+  font-size: 15px;
+  color: #2B2B2B;
+  margin-bottom: 6px;
+}
+
+/* PRICE */
+.price {
+  margin-bottom: 12px;
+}
+
+.old-price {
+  text-decoration: line-through;
+  color: #999;
+  margin-right: 6px;
+}
+
+.new-price {
+  color: #B58B00;
+  font-weight: 600;
+}
+
+/* BUTTONS */
+.btn-group {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+.buy-btn {
+  background: #2B2B2B;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.cart-btn {
+  background: transparent;
+  border: 1px solid #2B2B2B;
+  color: #2B2B2B;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.buy-btn:hover {
+  background: #000;
+}
+
+.cart-btn:hover {
+  background: #2B2B2B;
+  color: #fff;
+}
+
+.back-states-btn {
+  position: sticky;
+  top: 20px;
+  display: inline-block;
+
+  padding: 10px 18px;
+  background: #2C1A12;   /* rich brown */
+  color: #F5E6C8;        /* gold-beige */
+  font-weight: 500;
+  border-radius: 30px;
+  text-decoration: none;
+
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+  z-index: 100;
+}
+
+.back-states-btn:hover {
+  background: #3B2418;
+}
+
+
+
