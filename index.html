@@ -4,23 +4,39 @@
   <meta charset="UTF-8">
   <title>Vastra Bharat | Indian Traditional Clothing</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="script-styles.css">
 </head>
 <body>
 
 <header>
   <h1>Vastra Bharat</h1>
   <nav>
-    <a href="#">Home</a>
-    <a href="#">States</a>
-    <a href="#">About</a>
-    <a href="#">Contact</a>
+    <a href="index.html">Home</a>
+    <a href="#states">States</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="address.html">Address</a>
+    <a href="wishlist.html">Wishlist</a>
   </nav>
+  <div class="header-tools">
+    <div class="search-container">
+      <input type="text" id="search-input" placeholder="Search states...">
+    </div>
+    <div class="cart-icon" onclick="alert('Cart: ' + cart.cart.length + ' items\nTotal: ₹' + cart.getTotal().toFixed(2))">
+      🛒
+      <span id="cart-count" style="display: none;">0</span>
+    </div>
+  </div>
 </header>
 
   <section class="banner">
     <img src="backdrop.webp" alt="Traditional Sarees & Dresses of India">
 
-    <div class="banner-text">
+    <diid="no-results">
+    <p>No states found matching your search.</p>
+  </div>
+
+  <div v class="banner-text">
       <h1>Traditional Sarees & Dresses of India</h1>
       <p>Celebrating Indian Handloom & Heritage</p>
     </div>
@@ -37,75 +53,76 @@
       <p>Uppada & Gadwal Sarees</p>
     </a>
 
-    <div class="state-card">
+    <a href="states/telangana.html" class="state-card">
       <img src="Images/telangana.jpeg" alt="Telangana Saree">
       <h3>Telangana</h3>
       <p>Pochampally Ikat</p>
-    </div>
+    </a>
 
-    <div class="state-card">
+    <a href="states/tamilnadu.html" class="state-card">
       <img src="Images/tamilnadu.jpeg" alt="Tamil Nadu Saree">
       <h3>Tamil Nadu</h3>
       <p>Kanchipuram Silk Saree</p>
-    </div>
+    </a>
 
-    <div class="state-card">
+    <a href="states/kerala.html" class="state-card">
       <img src="Images/kerala.jpeg" alt="Kerala Saree">
       <h3>Kerala</h3>
       <p>Kasavu Saree</p>
-    </div>
+    </a>
 
-    <div class="state-card">
+    <a href="states/karnataka.html" class="state-card">
       <img src="Images/karnataka.jpeg" alt="Karnataka Saree">
       <h3>Karnataka</h3>
       <p>Mysore Silk Saree</p>
-    </div>
+    </a>
 
-    <div class="state-card">
+    <a href="states/maharastra.html" class="state-card">
       <img src="Images/maharastra.jpeg" alt="Maharashtra Saree">
       <h3>Maharashtra</h3>
       <p>Paithani Saree</p>
-    </div>
+    </a>
 
-    <div class="state-card">
+    <a href="states/gujarat.html" class="state-card">
       <img src="Images/gujarat.jpeg" alt="Gujarat Saree">
       <h3>Gujarat</h3>
       <p>Bandhani Saree</p>
-    </div>
+    </a>
 
-    <div class="state-card">
+    <a href="states/rajasthan.html" class="state-card">
       <img src="Images/rajasthan.jpeg" alt="Rajasthan Saree">
       <h3>Rajasthan</h3>
       <p>Leheriya Saree</p>
-    </div>
+    </a>
 
-    <div class="state-card">
+    <a href="states/west_bengal.html" class="state-card">
       <img src="Images/west_bengal.jpeg" alt="West Bengal Saree">
       <h3>West Bengal</h3>
       <p>Baluchari Saree</p>
-    </div>
+    </a>
 
-    <div class="state-card">
+    <a href="states/punjab.html" class="state-card">
       <img src="Images/punjab.jpeg" alt="Punjab Dress">
       <h3>Punjab</h3>
       <p>Phulkari Dupatta</p>
-    </div>
+    </a>
 
-    <div class="state-card">
+    <a href="states/assam.html" class="state-card">
       <img src="Images/assam.jpeg" alt="Assam Dress">
       <h3>Assam</h3>
       <p>Mekhela Chador</p>
-    </div>
+    </a>
 
-    <div class="state-card">
+    <a href="states/odisha.html" class="state-card">
       <img src="Images/odisa.jpeg" alt="Odisha Saree">
       <h3>Odisha</h3>
       <p>Sambalpuri Saree</p>
-    </div>
+    </a>
 
   </div>
 </section>
 
+<script src="script.js"></script>
 <footer>
   <p>© 2026 Vastra Bharat | Celebrating Indian Textile Heritage</p>
 </footer>

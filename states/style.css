@@ -151,5 +151,61 @@
   background: #3B2418;
 }
 
+/* STATE INDICATOR */
+.state-indicator {
+  text-align: center;
+  padding: 20px;
+  color: #7A7A7A;
+  font-size: 16px;
+  margin: 20px 0;
+}
+
+/* HEADER STYLES FOR STATE PAGES */
+header {
+  background: #e6c3c4;
+  padding: 18px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  font-size: 26px;
+  letter-spacing: 1px;
+  color: #2B2B2B;
+}
+
+nav a {
+  color: #2B2B2B;
+  text-decoration: none;
+  margin-left: 22px;
+  font-weight: 500;
+}
+
+nav a:hover {
+  color: #B58B00;
+}
+
+/* FOOTER STYLES */
+footer {
+  background: #E3B7A0;
+  color: #2B2B2B;
+  text-align: center;
+  padding: 18px;
+  font-size: 14px;
+  margin-top: 40px;
+}
+
+/* STATE PAGES SECTION */
+.states {
+  padding: 70px;
+}
+
+.states h2 {
+  text-align: center;
+  margin-bottom: 45px;
+  font-size: 30px;
+  font-weight: 500;
+}
 
 

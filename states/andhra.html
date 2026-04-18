@@ -4,8 +4,18 @@
   <meta charset="UTF-8">
   <title>Andhra Pradesh Sarees</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../script-styles.css">
 </head>
 <body>
+  <!-- Navigation -->
+  <nav style="background: #f9f9f9; padding: 15px; text-align: center; border-bottom: 1px solid #ddd;">
+    <a href="../index.html" style="margin: 0 15px; text-decoration: none; color: #B58B00; font-weight: bold;">Home</a>
+    <a href="../wishlist.html" style="margin: 0 15px; text-decoration: none; color: #B58B00; font-weight: bold;">Wishlist</a>
+    <a href="../about.html" style="margin: 0 15px; text-decoration: none; color: #B58B00; font-weight: bold;">About</a>
+    <a href="../contact.html" style="margin: 0 15px; text-decoration: none; color: #B58B00; font-weight: bold;">Contact</a>
+    <a href="../address.html" style="margin: 0 15px; text-decoration: none; color: #B58B00; font-weight: bold;">Address</a>
+  </nav>
+
   <!-- Back to States Button -->
   <a href="../index.html" class="back-states-btn andhra">
     ← Back to States
@@ -22,108 +32,214 @@
   <div class="model-grid">
     <div class="model-card">
       <span class="discount-badge">20% OFF</span>
-      <img src="C:\Users\yamin\OneDrive\Desktop\Vastra Bharat\Images\uppada.jpeg"   alt="Uppada Saree">
+      <img src="../Images/uppada.jpeg" alt="Uppada Saree">
       <div class="product-info">
-      <p class="product-name">Uppada Silk Saree</p>
-      <p class="price">
-        <span class="old-price">₹5,999</span>
-        <span class="new-price">₹4,199</span>
-      </p>
-
-      <div class="btn-group">
-        <button class="buy-btn">Buy Now</button>
-        <button class="cart-btn">Add to Cart</button>
+        <p class="product-name">Uppada Silk Saree</p>
+        <p class="price">
+          <span class="old-price">₹5,999</span>
+          <span class="new-price">₹4,199</span>
+        </p>
+        <div class="quantity-wrapper">
+          <button class="qty-btn">−</button>
+          <input type="number" class="quantity-input" value="1" min="1">
+          <button class="qty-btn">+</button>
+        </div>
+        <div class="btn-group">
+          <button class="buy-btn">Buy Now</button>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+        <button class="wishlist-btn" data-product="Uppada Silk Saree" data-price="4199" data-image="../Images/uppada.jpeg">🤍 Add to Wishlist</button>
       </div>
     </div>
-  </div>
 
-  <!-- COPY SAME STRUCTURE FOR OTHER 5 IMAGES -->
-   <div class="model-card">
+    <div class="model-card">
       <span class="discount-badge">40% OFF</span>
-      <img src="C:\Users\yamin\OneDrive\Desktop\Vastra Bharat\Images\gadhwal.jpeg"   alt="Gadwal Saree">
+      <img src="../Images/gadhwal.jpeg" alt="Gadwal Saree">
       <div class="product-info">
-      <p class="product-name">Gadwal Cotton Silk</p>
-      <p class="price">
-        <span class="old-price">₹8,999</span>
-        <span class="new-price">₹5,199</span>
-      </p>
-
-      <div class="btn-group">
-        <button class="buy-btn">Buy Now</button>
-        <button class="cart-btn">Add to Cart</button>
+        <p class="product-name">Gadwal Cotton Silk</p>
+        <p class="price">
+          <span class="old-price">₹8,999</span>
+          <span class="new-price">₹5,199</span>
+        </p>
+        <div class="quantity-wrapper">
+          <button class="qty-btn">−</button>
+          <input type="number" class="quantity-input" value="1" min="1">
+          <button class="qty-btn">+</button>
+        </div>
+        <div class="btn-group">
+          <button class="buy-btn">Buy Now</button>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+        <button class="wishlist-btn" data-product="Gadwal Cotton Silk" data-price="5199" data-image="../Images/gadhwal.jpeg">🤍 Add to Wishlist</button>
       </div>
     </div>
-  </div>
 
-  <div class="model-card">
+    <div class="model-card">
       <span class="discount-badge">10% OFF</span>
-      <img src="C:\Users\yamin\OneDrive\Desktop\Vastra Bharat\Images\handloom.jpeg"   alt="Traditional Saree">
+      <img src="../Images/handloom.jpeg" alt="Traditional Saree">
       <div class="product-info">
-      <p class="product-name">Traditional Handloom</p>
-      <p class="price">
-        <span class="old-price">₹4,999</span>
-        <span class="new-price">₹4,499</span>
-      </p>
-
-      <div class="btn-group">
-        <button class="buy-btn">Buy Now</button>
-        <button class="cart-btn">Add to Cart</button>
+        <p class="product-name">Traditional Handloom</p>
+        <p class="price">
+          <span class="old-price">₹4,999</span>
+          <span class="new-price">₹4,499</span>
+        </p>
+        <div class="quantity-wrapper">
+          <button class="qty-btn">−</button>
+          <input type="number" class="quantity-input" value="1" min="1">
+          <button class="qty-btn">+</button>
+        </div>
+        <div class="btn-group">
+          <button class="buy-btn">Buy Now</button>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+        <button class="wishlist-btn" data-product="Traditional Handloom" data-price="4499" data-image="../Images/handloom.jpeg">🤍 Add to Wishlist</button>
       </div>
     </div>
-  </div>
 
-  <div class="model-card">
+    <div class="model-card">
       <span class="discount-badge">20% OFF</span>
-      <img src="C:\Users\yamin\OneDrive\Desktop\Vastra Bharat\Images\designer.jpeg"   alt="Designer Saree">
+      <img src="../Images/designer.jpeg" alt="Designer Saree">
       <div class="product-info">
-      <p class="product-name">Designer Uppada</p>
-      <p class="price">
-        <span class="old-price">₹6,999</span>
-        <span class="new-price">₹5,199</span>
-      </p>
-
-      <div class="btn-group">
-        <button class="buy-btn">Buy Now</button>
-        <button class="cart-btn">Add to Cart</button>
+        <p class="product-name">Designer Uppada</p>
+        <p class="price">
+          <span class="old-price">₹6,999</span>
+          <span class="new-price">₹5,199</span>
+        </p>
+        <div class="quantity-wrapper">
+          <button class="qty-btn">−</button>
+          <input type="number" class="quantity-input" value="1" min="1">
+          <button class="qty-btn">+</button>
+        </div>
+        <div class="btn-group">
+          <button class="buy-btn">Buy Now</button>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+        <button class="wishlist-btn" data-product="Designer Uppada" data-price="5199" data-image="../Images/designer.jpeg">🤍 Add to Wishlist</button>
       </div>
     </div>
-  </div>
 
-  <div class="model-card">
+    <div class="model-card">
       <span class="discount-badge">50% OFF</span>
-      <img src="C:\Users\yamin\OneDrive\Desktop\Vastra Bharat\Images\wedding.jpeg"   alt="Wedding Saree">
+      <img src="../Images/wedding.jpeg" alt="Wedding Saree">
       <div class="product-info">
-      <p class="product-name">Wedding Collection</p>
-      <p class="price">
-        <span class="old-price">₹10,999</span>
-        <span class="new-price">₹6,199</span>
-      </p>
-
-      <div class="btn-group">
-        <button class="buy-btn">Buy Now</button>
-        <button class="cart-btn">Add to Cart</button>
+        <p class="product-name">Wedding Collection</p>
+        <p class="price">
+          <span class="old-price">₹10,999</span>
+          <span class="new-price">₹6,199</span>
+        </p>
+        <div class="quantity-wrapper">
+          <button class="qty-btn">−</button>
+          <input type="number" class="quantity-input" value="1" min="1">
+          <button class="qty-btn">+</button>
+        </div>
+        <div class="btn-group">
+          <button class="buy-btn">Buy Now</button>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+        <button class="wishlist-btn" data-product="Wedding Collection" data-price="6199" data-image="../Images/wedding.jpeg">🤍 Add to Wishlist</button>
       </div>
     </div>
-  </div>
-
-  <div class="model-card">
-      <span class="discount-badge">20% OFF</span>
-      <img src="C:\Users\yamin\OneDrive\Desktop\Vastra Bharat\Images\festival.jpeg"   alt="Festive Saree">
-      <div class="product-info">
-      <p class="product-name">Festive Silk Saree</p>
-      <p class="price">
-        <span class="old-price">₹3,999</span>
-        <span class="new-price">₹2,199</span>
-      </p>
-
-      <div class="btn-group">
-        <button class="buy-btn">Buy Now</button>
-        <button class="cart-btn">Add to Cart</button>
-      </div>
-    </div>
-  </div>
   </div>
 </section>
 
+<section class="states">
+  <h2>Andhra Pradesh Dresses Collection</h2>
+
+  <div class="model-grid">
+    <div class="model-card">
+      <span class="discount-badge">25% OFF</span>
+      <img src="https://images.unsplash.com/photo-1609886527595-0cb4ff298ff0?w=400&h=500&fit=crop" alt="Nixi Choli">
+      <div class="product-info">
+        <p class="product-name">Nixi Choli - Traditional</p>
+        <p class="price">
+          <span class="old-price">₹3,999</span>
+          <span class="new-price">₹2,999</span>
+        </p>
+        <div class="quantity-wrapper">
+          <button class="qty-btn">−</button>
+          <input type="number" class="quantity-input" value="1" min="1">
+          <button class="qty-btn">+</button>
+        </div>
+        <div class="btn-group">
+          <button class="buy-btn">Buy Now</button>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+        <button class="wishlist-btn" data-product="Nixi Choli - Traditional" data-price="2999" data-image="https://images.unsplash.com/photo-1609886527595-0cb4ff298ff0?w=400&h=500&fit=crop">🤍 Add to Wishlist</button>
+      </div>
+    </div>
+
+    <div class="model-card">
+      <span class="discount-badge">30% OFF</span>
+      <img src="https://images.unsplash.com/photo-1595614989673-7bd4e27c9e57?w=400&h=500&fit=crop" alt="Designer Blouse">
+      <div class="product-info">
+        <p class="product-name">Designer Andhra Blouse</p>
+        <p class="price">
+          <span class="old-price">₹4,999</span>
+          <span class="new-price">₹3,499</span>
+        </p>
+        <div class="quantity-wrapper">
+          <button class="qty-btn">−</button>
+          <input type="number" class="quantity-input" value="1" min="1">
+          <button class="qty-btn">+</button>
+        </div>
+        <div class="btn-group">
+          <button class="buy-btn">Buy Now</button>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+        <button class="wishlist-btn" data-product="Designer Andhra Blouse" data-price="3499" data-image="https://images.unsplash.com/photo-1595614989673-7bd4e27c9e57?w=400&h=500&fit=crop">🤍 Add to Wishlist</button>
+      </div>
+    </div>
+
+    <div class="model-card">
+      <span class="discount-badge">15% OFF</span>
+      <img src="https://images.unsplash.com/photo-1590702514433-f86ea46b8753?w=400&h=500&fit=crop" alt="Festival Dress">
+      <div class="product-info">
+        <p class="product-name">Festival Andhra Dress</p>
+        <p class="price">
+          <span class="old-price">₹5,499</span>
+          <span class="new-price">₹4,699</span>
+        </p>
+        <div class="quantity-wrapper">
+          <button class="qty-btn">−</button>
+          <input type="number" class="quantity-input" value="1" min="1">
+          <button class="qty-btn">+</button>
+        </div>
+        <div class="btn-group">
+          <button class="buy-btn">Buy Now</button>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+        <button class="wishlist-btn" data-product="Festival Andhra Dress" data-price="4699" data-image="https://images.unsplash.com/photo-1590702514433-f86ea46b8753?w=400&h=500&fit=crop">🤍 Add to Wishlist</button>
+      </div>
+    </div>
+
+    <div class="model-card">
+      <span class="discount-badge">35% OFF</span>
+      <img src="https://images.unsplash.com/photo-1615372915167-d50b20288ce3?w=400&h=500&fit=crop" alt="Wedding Dress">
+      <div class="product-info">
+        <p class="product-name">Wedding Andhra Dress</p>
+        <p class="price">
+          <span class="old-price">₹8,999</span>
+          <span class="new-price">₹5,849</span>
+        </p>
+        <div class="quantity-wrapper">
+          <button class="qty-btn">−</button>
+          <input type="number" class="quantity-input" value="1" min="1">
+          <button class="qty-btn">+</button>
+        </div>
+        <div class="btn-group">
+          <button class="buy-btn">Buy Now</button>
+          <button class="cart-btn">Add to Cart</button>
+        </div>
+        <button class="wishlist-btn" data-product="Wedding Andhra Dress" data-price="5849" data-image="https://images.unsplash.com/photo-1615372915167-d50b20288ce3?w=400&h=500&fit=crop">🤍 Add to Wishlist</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Vastra Bharat | Celebrating Indian Textile Heritage</p>
+</footer>
+
+<script src="../script.js"></script>
 </body>
 </html>
